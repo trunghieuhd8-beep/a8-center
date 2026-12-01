@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-01 10:10",
+  "updated": "2026-12-01 11:24",
   "notice": null,
   "plugins": [
     {
@@ -96,12 +96,12 @@
       "min_sketchup": 2021,
       "icon": "icons/a8_window.png",
       "restart": true,
-      "version": "1.0.0",
-      "download": "packages/A8_Cua_Nhom_Kinh_1.0.0.rbz",
-      "sha256": "45cb9098872815c6611c03523b34b8a622524d77b0ce3c5dfcf376c17c4e5bf6",
-      "size": 53103,
+      "version": "1.0.1",
+      "download": "packages/A8_Cua_Nhom_Kinh_1.0.1.rbz",
+      "sha256": "de7e805bcd9bae6a6849a6b716a2fdbf7d796124a3e855340b431119a351db3c",
+      "size": 58826,
       "date": "01/12/2026",
-      "notes": "1.0.0 · 01/12/2026\n\nBản đầu tiên. Chọn mặt ô cửa (chữ nhật, vòm, tròn, đa giác) → bảng có hình mặt đứng 2D, tự chia cánh theo bề rộng. Bấm từng ô chọn Fix / Mở quay / Mở hất / Lật-quay / Lùa / Gập trượt, bản lề hoặc hướng trượt. Ô fix trên / dưới bật tắt được, nhập chiều cao, liền một tấm hoặc chia theo cánh. Hệ Xingfa 55 / 93, Việt Pháp 4400 / 2600, PMA (kích thước sửa được), 5 màu nhôm, 4 loại kính. Nan dọc, nan ngang, ô vuông, ô trám, hoa quạt cho vòm tân cổ điển. Tay nắm mặc định (component thay được). Tag riêng cho khung, cánh, kính, nan, tay nắm, ký hiệu mở (nét đứt). Chọn cửa đã dựng bấm lại nút để sửa và dựng lại tại chỗ."
+      "notes": "1.0.1 · 01/12/2026\n\nSửa đố đứng đâm xuyên đố ngang (fix trên / dưới). Nẹp kính chỉ lộ 3–5 mm như cửa thật, bậc chặn dựng theo từng ô, cánh không còn đè lên bậc khung. Ký hiệu cửa gập khác mở quay: tam giác đảo chiều từng cánh + mũi tên phía xếp cánh, tay nắm chỉ ở cánh ngoài cùng. Thêm \"Xem mở cánh mẫu\" (kéo góc 0–90°): cánh quay / hất xoay theo bản lề, lùa trượt, gập xếp zic-zắc; chọn mở ra phía trước hay phía sau. Ô fix trên / dưới gộp được tuỳ ý (vd 4 cánh nhưng fix trên chia 2): bấm ô fix → Gộp với ô bên phải / Tách.\n\n1.0.0 · 01/12/2026\n\nBản đầu tiên. Chọn mặt ô cửa (chữ nhật, vòm, tròn, đa giác) → bảng có hình mặt đứng 2D, tự chia cánh theo bề rộng. Bấm từng ô chọn Fix / Mở quay / Mở hất / Lật-quay / Lùa / Gập trượt, bản lề hoặc hướng trượt. Ô fix trên / dưới bật tắt được, nhập chiều cao, liền một tấm hoặc chia theo cánh. Hệ Xingfa 55 / 93, Việt Pháp 4400 / 2600, PMA (kích thước sửa được), 5 màu nhôm, 4 loại kính. Nan dọc, nan ngang, ô vuông, ô trám, hoa quạt cho vòm tân cổ điển. Tay nắm mặc định (component thay được). Tag riêng cho khung, cánh, kính, nan, tay nắm, ký hiệu mở (nét đứt). Chọn cửa đã dựng bấm lại nút để sửa và dựng lại tại chỗ."
     }
   ]
 }
