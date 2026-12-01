@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-01 15:18",
+  "updated": "2026-12-01 15:51",
   "notice": null,
   "plugins": [
     {
@@ -96,12 +96,12 @@
       "min_sketchup": 2021,
       "icon": "icons/a8_window.png",
       "restart": true,
-      "version": "1.0.2",
-      "download": "packages/A8_Cua_Nhom_Kinh_1.0.2.rbz",
-      "sha256": "965cca4664f82261af70b2020fc2db90fc11af10bf2a267f4e1ff5305bcf6fcd",
-      "size": 64119,
+      "version": "1.0.3",
+      "download": "packages/A8_Cua_Nhom_Kinh_1.0.3.rbz",
+      "sha256": "e5d8daf20eddd5fb18ad383f8ccd44450bdedb9b88416b6625d726368a9eb8fb",
+      "size": 66393,
       "date": "01/12/2026",
-      "notes": "1.0.2 · 01/12/2026\n\nHoa song đồng: nan mảnh chỉnh bản (mặc định 10 mm), kiểu Chữ thập (1 nan dọc giữa + nan ngang), hoa ở giao điểm (hoa thị, hoa trám, hoa dây) và một bông lớn giữa ô, chỉnh cỡ được. Hoa là component (A8 Hoa thi / A8 Hoa tram / A8 Hoa day), thay bằng hoa thư viện được. Mẫu nhanh \"Hoa đồng tân cổ điển\". Nút \"Áp nan/hoa cho mọi ô\".\n\n1.0.1 · 01/12/2026\n\nSửa đố đứng đâm xuyên đố ngang (fix trên / dưới). Nẹp kính chỉ lộ 3–5 mm như cửa thật, bậc chặn dựng theo từng ô, cánh không còn đè lên bậc khung. Ký hiệu cửa gập khác mở quay: tam giác đảo chiều từng cánh + mũi tên phía xếp cánh, tay nắm chỉ ở cánh ngoài cùng. Thêm \"Xem mở cánh mẫu\" (kéo góc 0–90°): cánh quay / hất xoay theo bản lề, lùa trượt, gập xếp zic-zắc; chọn mở ra phía trước hay phía sau. Ô fix trên / dưới gộp được tuỳ ý (vd 4 cánh nhưng fix trên chia 2): bấm ô fix → Gộp với ô bên phải / Tách.\n\n1.0.0 · 01/12/2026\n\nBản đầu tiên. Chọn mặt ô cửa (chữ nhật, vòm, tròn, đa giác) → bảng có hình mặt đứng 2D, tự chia cánh theo bề rộng. Bấm từng ô chọn Fix / Mở quay / Mở hất / Lật-quay / Lùa / Gập trượt, bản lề hoặc hướng trượt. Ô fix trên / dưới bật tắt được, nhập chiều cao, liền một tấm hoặc chia theo cánh. Hệ Xingfa 55 / 93, Việt Pháp 4400 / 2600, PMA (kích thước sửa được), 5 màu nhôm, 4 loại kính. Nan dọc, nan ngang, ô vuông, ô trám, hoa quạt cho vòm tân cổ điển. Tay nắm mặc định (component thay được). Tag riêng cho khung, cánh, kính, nan, tay nắm, ký hiệu mở (nét đứt). Chọn cửa đã dựng bấm lại nút để sửa và dựng lại tại chỗ."
+      "notes": "1.0.3 · 01/12/2026\n\n- Gộp / tách ô tuỳ ý bằng nút tròn trên từng đường đố, ở cả hàng chính, fix trên và fix dưới. Ví dụ 4 cánh mà fix trên chia 2 ô lệch nhau.\n- Loại mới **Mở quay 2 cánh (vào nhau)**: 2 cánh trong 1 ô, không có đố giữa, mỗi cánh một bản lề. Gộp 2 ô mở quay trái + phải thì tự chuyển sang loại này. Mẫu \"2 cánh mở quay\" và cửa mới 2 cánh mặc định dùng loại này.\n- Sửa gập trượt: khi mở, thân các cánh đâm vào nhau. Bản lề giữa 2 cánh giờ đổi mặt xen kẽ (mặt trước / mặt sau) theo góc gập, các cánh chỉ chạm nhau ở bản lề.\n\n1.0.2 · 01/12/2026\n\nHoa song đồng: nan mảnh chỉnh bản (mặc định 10 mm), kiểu Chữ thập (1 nan dọc giữa + nan ngang), hoa ở giao điểm (hoa thị, hoa trám, hoa dây) và một bông lớn giữa ô, chỉnh cỡ được. Hoa là component (A8 Hoa thi / A8 Hoa tram / A8 Hoa day), thay bằng hoa thư viện được. Mẫu nhanh \"Hoa đồng tân cổ điển\". Nút \"Áp nan/hoa cho mọi ô\".\n\n1.0.1 · 01/12/2026\n\nSửa đố đứng đâm xuyên đố ngang (fix trên / dưới). Nẹp kính chỉ lộ 3–5 mm như cửa thật, bậc chặn dựng theo từng ô, cánh không còn đè lên bậc khung. Ký hiệu cửa gập khác mở quay: tam giác đảo chiều từng cánh + mũi tên phía xếp cánh, tay nắm chỉ ở cánh ngoài cùng. Thêm \"Xem mở cánh mẫu\" (kéo góc 0–90°): cánh quay / hất xoay theo bản lề, lùa trượt, gập xếp zic-zắc; chọn mở ra phía trước hay phía sau. Ô fix trên / dưới gộp được tuỳ ý (vd 4 cánh nhưng fix trên chia 2): bấm ô fix → Gộp với ô bên phải / Tách."
     }
   ]
 }
