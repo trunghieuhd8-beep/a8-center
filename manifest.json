@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-11-26 22:32",
+  "updated": "2026-12-01 09:36",
   "notice": null,
   "plugins": [
     {
@@ -35,12 +35,12 @@
       "paid": true,
       "trial": true,
       "key_hint": "A8MT-…",
-      "version": "0.3.6",
-      "download": "packages/A8_Model_Tools_0.3.6.rbz",
-      "sha256": "6209c246e2104120817c40bc16fb25bc2aeacc2368a834d72a960ca3797b534c",
-      "size": 458837,
-      "date": "26/11/2026",
-      "notes": "0.3.6 · 26/11/2026\n\nGộp A8 Max Fix vào bộ dựng hình (nút Max Fix trên thanh A8). Bộ A8 Model Tools chuyển sang bản quyền A8: đăng nhập tên + SĐT, dùng thử 1 ngày, kích hoạt key A8MT-… hoặc Combo A8 (menu Extensions › A8 - Cong cu dung hinh › A8 Ban quyen). Nạp file bằng đường dẫn cố định để chạy được khi mã hoá .rbe.\n\n0.3.5 · 26/11/2026\n\nThêm Chữ 3D vào cuối thanh A8. Mỗi ký tự dựng một lần thành component dùng chung nên nhẹ hơn chữ 3D mặc định. Rải chữ thẳng, cung đứng (vồng lên / võng xuống), ốp mặt cong (lồi / lõm) hoặc sóng; nhiều dòng, căn lề, giãn chữ, giãn dòng, độ mịn nét cong. Bấm lên mặt tường thì chữ đứng quay ra ngoài, bấm lên sàn thì chữ nằm. Chọn chữ đã tạo rồi bật công cụ để sửa.\n\n0.3.4 · 26/11/2026\n\nChỉ âm tường khoét được vỏ tường hở (mặt tiền có ô cửa, mặt hông, không khép kín khối). Trước đây báo \"Chọn tường khối kín hoặc một mặt tường phẳng đứng riêng\". Với vỏ hở, rãnh được kẻ lên mặt rồi push/pull lõm vào; khối kín vẫn dùng boolean như cũ."
+      "version": "0.3.7",
+      "download": "packages/A8_Model_Tools_0.3.7.rbz",
+      "sha256": "14d57fdafed6d613edf10b8d4cdc21a38fa194928fb13ec04f2f4102bd7a8d84",
+      "size": 468567,
+      "date": "01/12/2026",
+      "notes": "0.3.7 · 01/12/2026\n\nThêm nút Dán ảnh: copy ảnh ở trình duyệt, Zalo, Photoshop, ảnh chụp màn hình hoặc copy file ảnh trong thư mục, bấm nút là dán thẳng vào model (giữ nền trong suốt của ảnh PNG). Rê chuột đặt lên tường / sàn, gõ bề rộng (mm). Đang chọn mặt thì ảnh được phủ làm vật liệu lên các mặt đó.\n\n0.3.6 · 26/11/2026\n\nGộp A8 Max Fix vào bộ dựng hình (nút Max Fix trên thanh A8). Bộ A8 Model Tools chuyển sang bản quyền A8: đăng nhập tên + SĐT, dùng thử 1 ngày, kích hoạt key A8MT-… hoặc Combo A8 (menu Extensions › A8 - Cong cu dung hinh › A8 Ban quyen). Nạp file bằng đường dẫn cố định để chạy được khi mã hoá .rbe.\n\n0.3.5 · 26/11/2026\n\nThêm Chữ 3D vào cuối thanh A8. Mỗi ký tự dựng một lần thành component dùng chung nên nhẹ hơn chữ 3D mặc định. Rải chữ thẳng, cung đứng (vồng lên / võng xuống), ốp mặt cong (lồi / lõm) hoặc sóng; nhiều dòng, căn lề, giãn chữ, giãn dòng, độ mịn nét cong. Bấm lên mặt tường thì chữ đứng quay ra ngoài, bấm lên sàn thì chữ nằm. Chọn chữ đã tạo rồi bật công cụ để sửa."
     },
     {
       "slug": "hsnt2d",
