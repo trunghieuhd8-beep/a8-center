@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-01 12:07",
+  "updated": "2026-12-01 14:30",
   "notice": null,
   "plugins": [
     {
@@ -35,12 +35,12 @@
       "paid": true,
       "trial": true,
       "key_hint": "A8MT-…",
-      "version": "0.3.8",
-      "download": "packages/A8_Model_Tools_0.3.8.rbz",
-      "sha256": "e549a983d7d8b76e0ca2a42d460ed6dc3e1663b35627d349980ca8fdd5af5bdd",
-      "size": 502890,
+      "version": "0.3.9",
+      "download": "packages/A8_Model_Tools_0.3.9.rbz",
+      "sha256": "b1a89b896ea6a6336b80045d14eeae0d9ea02e37b031edcadd14945efb06f07e",
+      "size": 505701,
       "date": "01/12/2026",
-      "notes": "0.3.8 · 01/12/2026\n\nThêm nút Mái ngói. Chọn 1 mặt bằng mái (đa giác lồi) → tạo mái 4 dốc / 2 dốc / 1 dốc: độ dốc, vươn mái, diềm, đầu hồi, sống nóc theo cạnh dài hoặc ngắn, lợp ngói luôn. Chọn các mặt mái dốc có sẵn → rải ngói theo chiều nước chảy, ngói nóc tự chạy trên sống nóc và sống mái. 7 loại: ngói đất nung 22 viên/m², ngói màu sóng (Thái, SCG), ngói phẳng, ngói âm dương, ngói mũi hài, tôn giả ngói, tôn sóng vuông. Viên ngói low-poly 10–20 mặt, là component thay được. Màu tuỳ chọn, loang màu nhẹ. Chế độ nhẹ chỉ dán texture. Chọn mái đã tạo bấm lại nút để sửa.\n\n0.3.7 · 01/12/2026\n\nThêm nút Dán ảnh: copy ảnh ở trình duyệt, Zalo, Photoshop, ảnh chụp màn hình hoặc copy file ảnh trong thư mục, bấm nút là dán thẳng vào model (giữ nền trong suốt của ảnh PNG). Rê chuột đặt lên tường / sàn, gõ bề rộng (mm). Đang chọn mặt thì ảnh được phủ làm vật liệu lên các mặt đó.\n\n0.3.6 · 26/11/2026\n\nGộp A8 Max Fix vào bộ dựng hình (nút Max Fix trên thanh A8). Bộ A8 Model Tools chuyển sang bản quyền A8: đăng nhập tên + SĐT, dùng thử 1 ngày, kích hoạt key A8MT-… hoặc Combo A8 (menu Extensions › A8 - Cong cu dung hinh › A8 Ban quyen). Nạp file bằng đường dẫn cố định để chạy được khi mã hoá .rbe."
+      "notes": "0.3.9 · 01/12/2026\n\nViết lại Dọn nét, gộp với Quét sạch model thành 2 chế độ. Nút **Dọn nét** dọn trong Group/Component, mặt, cạnh đang chọn. Nút **Dọn rác toàn file** quét mọi cấp Group/Component. Dung sai mặt phẳng 0,01 mm / 0,1° chỉnh được (trước đây gần như bằng 0 nên hình import không dọn được). Mới: xoá mặt ngăn bên trong giữa các khối ghép sát nhau, nhờ đó nét kẻ ô bên ngoài biến mất. Hai mặt chỉ gần phẳng (xoá nét sẽ mất mặt) thì nét được làm mềm + ẩn thay vì huỷ cả lệnh. Nét mềm được tính như nét ẩn. Hai mặt lật ngược nhau vẫn gộp được.\n\n0.3.8 · 01/12/2026\n\nThêm nút Mái ngói. Chọn 1 mặt bằng mái (đa giác lồi) → tạo mái 4 dốc / 2 dốc / 1 dốc: độ dốc, vươn mái, diềm, đầu hồi, sống nóc theo cạnh dài hoặc ngắn, lợp ngói luôn. Chọn các mặt mái dốc có sẵn → rải ngói theo chiều nước chảy, ngói nóc tự chạy trên sống nóc và sống mái. 7 loại: ngói đất nung 22 viên/m², ngói màu sóng (Thái, SCG), ngói phẳng, ngói âm dương, ngói mũi hài, tôn giả ngói, tôn sóng vuông. Viên ngói low-poly 10–20 mặt, là component thay được. Màu tuỳ chọn, loang màu nhẹ. Chế độ nhẹ chỉ dán texture. Chọn mái đã tạo bấm lại nút để sửa.\n\n0.3.7 · 01/12/2026\n\nThêm nút Dán ảnh: copy ảnh ở trình duyệt, Zalo, Photoshop, ảnh chụp màn hình hoặc copy file ảnh trong thư mục, bấm nút là dán thẳng vào model (giữ nền trong suốt của ảnh PNG). Rê chuột đặt lên tường / sàn, gõ bề rộng (mm). Đang chọn mặt thì ảnh được phủ làm vật liệu lên các mặt đó."
     },
     {
       "slug": "hsnt2d",
