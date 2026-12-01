@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-01 15:51",
+  "updated": "2026-12-01 17:24",
   "notice": null,
   "plugins": [
     {
@@ -96,12 +96,12 @@
       "min_sketchup": 2021,
       "icon": "icons/a8_window.png",
       "restart": true,
-      "version": "1.0.3",
-      "download": "packages/A8_Cua_Nhom_Kinh_1.0.3.rbz",
-      "sha256": "e5d8daf20eddd5fb18ad383f8ccd44450bdedb9b88416b6625d726368a9eb8fb",
-      "size": 66393,
+      "version": "1.0.4",
+      "download": "packages/A8_Cua_Nhom_Kinh_1.0.4.rbz",
+      "sha256": "47ee2e22cab24a235bae5aa3e2b6bd634ad90606ba8d56fd8c478411c29ec7ed",
+      "size": 66749,
       "date": "01/12/2026",
-      "notes": "1.0.3 · 01/12/2026\n\n- Gộp / tách ô tuỳ ý bằng nút tròn trên từng đường đố, ở cả hàng chính, fix trên và fix dưới. Ví dụ 4 cánh mà fix trên chia 2 ô lệch nhau.\n- Loại mới **Mở quay 2 cánh (vào nhau)**: 2 cánh trong 1 ô, không có đố giữa, mỗi cánh một bản lề. Gộp 2 ô mở quay trái + phải thì tự chuyển sang loại này. Mẫu \"2 cánh mở quay\" và cửa mới 2 cánh mặc định dùng loại này.\n- Sửa gập trượt: khi mở, thân các cánh đâm vào nhau. Bản lề giữa 2 cánh giờ đổi mặt xen kẽ (mặt trước / mặt sau) theo góc gập, các cánh chỉ chạm nhau ở bản lề.\n\n1.0.2 · 01/12/2026\n\nHoa song đồng: nan mảnh chỉnh bản (mặc định 10 mm), kiểu Chữ thập (1 nan dọc giữa + nan ngang), hoa ở giao điểm (hoa thị, hoa trám, hoa dây) và một bông lớn giữa ô, chỉnh cỡ được. Hoa là component (A8 Hoa thi / A8 Hoa tram / A8 Hoa day), thay bằng hoa thư viện được. Mẫu nhanh \"Hoa đồng tân cổ điển\". Nút \"Áp nan/hoa cho mọi ô\".\n\n1.0.1 · 01/12/2026\n\nSửa đố đứng đâm xuyên đố ngang (fix trên / dưới). Nẹp kính chỉ lộ 3–5 mm như cửa thật, bậc chặn dựng theo từng ô, cánh không còn đè lên bậc khung. Ký hiệu cửa gập khác mở quay: tam giác đảo chiều từng cánh + mũi tên phía xếp cánh, tay nắm chỉ ở cánh ngoài cùng. Thêm \"Xem mở cánh mẫu\" (kéo góc 0–90°): cánh quay / hất xoay theo bản lề, lùa trượt, gập xếp zic-zắc; chọn mở ra phía trước hay phía sau. Ô fix trên / dưới gộp được tuỳ ý (vd 4 cánh nhưng fix trên chia 2): bấm ô fix → Gộp với ô bên phải / Tách."
+      "notes": "1.0.4 · 01/12/2026\n\n- Sửa: Loại cửa \"Mở quay 2 cánh\" mà nhập Số cánh 2 thì thành 2 ô × 2 cánh (4 cánh). Giờ Số cánh là số cánh thật: tự gộp từng cặp thành 1 ô 2 cánh không đố giữa; số lẻ thì cánh cuối là mở quay đơn.\n- Bảng báo \"tắt hẳn và mở lại SketchUp\" khi plugin vừa cập nhật mà SketchUp vẫn chạy code cũ (trước đây nhãn ô hiện \"undefined\" và dựng sai).\n\n1.0.3 · 01/12/2026\n\n- Gộp / tách ô tuỳ ý bằng nút tròn trên từng đường đố, ở cả hàng chính, fix trên và fix dưới. Ví dụ 4 cánh mà fix trên chia 2 ô lệch nhau.\n- Loại mới **Mở quay 2 cánh (vào nhau)**: 2 cánh trong 1 ô, không có đố giữa, mỗi cánh một bản lề. Gộp 2 ô mở quay trái + phải thì tự chuyển sang loại này. Mẫu \"2 cánh mở quay\" và cửa mới 2 cánh mặc định dùng loại này.\n- Sửa gập trượt: khi mở, thân các cánh đâm vào nhau. Bản lề giữa 2 cánh giờ đổi mặt xen kẽ (mặt trước / mặt sau) theo góc gập, các cánh chỉ chạm nhau ở bản lề.\n\n1.0.2 · 01/12/2026\n\nHoa song đồng: nan mảnh chỉnh bản (mặc định 10 mm), kiểu Chữ thập (1 nan dọc giữa + nan ngang), hoa ở giao điểm (hoa thị, hoa trám, hoa dây) và một bông lớn giữa ô, chỉnh cỡ được. Hoa là component (A8 Hoa thi / A8 Hoa tram / A8 Hoa day), thay bằng hoa thư viện được. Mẫu nhanh \"Hoa đồng tân cổ điển\". Nút \"Áp nan/hoa cho mọi ô\"."
     }
   ]
 }
