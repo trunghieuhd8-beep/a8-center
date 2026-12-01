@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-01 14:58",
+  "updated": "2026-12-01 15:11",
   "notice": null,
   "plugins": [
     {
@@ -35,12 +35,12 @@
       "paid": true,
       "trial": true,
       "key_hint": "A8MT-…",
-      "version": "0.4.1",
-      "download": "packages/A8_Model_Tools_0.4.1.rbz",
-      "sha256": "d755c69255575993f8cd77b4a0d102ed08161811da36838347c123d139c5f6ec",
-      "size": 511605,
+      "version": "0.5.0",
+      "download": "packages/A8_Model_Tools_0.5.0.rbz",
+      "sha256": "5eb8afb081ff1ab2b643610c6578f652825f4ab88e7e6c387d5fc7d519b53e0c",
+      "size": 545150,
       "date": "01/12/2026",
-      "notes": "0.4.1 · 01/12/2026\n\nMái ngói: ngói phủ kín mặt mái. Viên chạm mép được cắt theo biên (trước đây chỉ đặt viên nguyên nên hở mép). Thêm ngói bò cho mặt đơn: ngói bò nóc ở đỉnh mái 1 dốc, ngói bò rìa ở 2 cạnh dốc tự do và đầu hồi. Có tuỳ chọn bật/tắt riêng.\n\n0.4.0 · 01/12/2026\n\nThêm nút **Dọn rác toàn file** (icon tờ file + chổi) ngay cạnh nút Dọn nét. Nút \"Quét sạch model\" cũ ở nhóm sau được bỏ để khỏi trùng.\n\n0.3.9 · 01/12/2026\n\nViết lại Dọn nét, gộp với Quét sạch model thành 2 chế độ. Nút **Dọn nét** dọn trong Group/Component, mặt, cạnh đang chọn. Nút **Dọn rác toàn file** quét mọi cấp Group/Component. Dung sai mặt phẳng 0,01 mm / 0,1° chỉnh được (trước đây gần như bằng 0 nên hình import không dọn được). Mới: xoá mặt ngăn bên trong giữa các khối ghép sát nhau, nhờ đó nét kẻ ô bên ngoài biến mất. Hai mặt chỉ gần phẳng (xoá nét sẽ mất mặt) thì nét được làm mềm + ẩn thay vì huỷ cả lệnh. Nét mềm được tính như nét ẩn. Hai mặt lật ngược nhau vẫn gộp được."
+      "notes": "0.5.0 · 01/12/2026\n\n**Cầu thang viết lại** với bảng 3 tab:\n- Hình & bậc: nhận các mặt bậc đã chia (thẳng, chữ L, chữ U, có chiếu nghỉ), 1 mặt dải cung (tự chia bậc cong) hoặc 1 mặt chữ nhật (tự chia bậc). Tổng cao, đảo chiều, số bậc; hiện N, h, b, 2h+b.\n- Kết cấu & ốp: BTCT liền khối đáy dốc / bậc xây đặc / bậc rời; ốp gỗ, đá; ốp cổ bậc; mũi bậc; LED mũi bậc.\n- Lan can & dầm: tay vịn 5 biên dạng, 4 vật liệu, LED dưới tay vịn; lan can kính hoặc song từng bên; dầm biên che hông / lộ hông / làm lan can / tự nhập.\n- Xem trước khung xanh: click mặt bằng để đổi, Shift+click thêm mặt bậc, double-click lấy cả mặt bằng. Chọn cầu thang đã tạo, bấm lại nút để sửa.\n\n**Mái ngói:** bỏ phần tạo mái. Chọn mặt nào thì lợp ngói lên mặt đó, kể cả mặt phẳng ngang.\n\n0.4.1 · 01/12/2026\n\nMái ngói: ngói phủ kín mặt mái. Viên chạm mép được cắt theo biên (trước đây chỉ đặt viên nguyên nên hở mép). Thêm ngói bò cho mặt đơn: ngói bò nóc ở đỉnh mái 1 dốc, ngói bò rìa ở 2 cạnh dốc tự do và đầu hồi. Có tuỳ chọn bật/tắt riêng.\n\n0.4.0 · 01/12/2026\n\nThêm nút **Dọn rác toàn file** (icon tờ file + chổi) ngay cạnh nút Dọn nét. Nút \"Quét sạch model\" cũ ở nhóm sau được bỏ để khỏi trùng."
     },
     {
       "slug": "hsnt2d",
