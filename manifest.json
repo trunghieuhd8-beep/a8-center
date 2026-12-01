@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-01 15:11",
+  "updated": "2026-12-01 15:18",
   "notice": null,
   "plugins": [
     {
@@ -35,12 +35,12 @@
       "paid": true,
       "trial": true,
       "key_hint": "A8MT-…",
-      "version": "0.5.0",
-      "download": "packages/A8_Model_Tools_0.5.0.rbz",
-      "sha256": "5eb8afb081ff1ab2b643610c6578f652825f4ab88e7e6c387d5fc7d519b53e0c",
-      "size": 545150,
+      "version": "0.5.1",
+      "download": "packages/A8_Model_Tools_0.5.1.rbz",
+      "sha256": "ee80b0f77acf48aad80425c62ab1e334383ab9219f2dbe19802e67cd3358e32e",
+      "size": 546157,
       "date": "01/12/2026",
-      "notes": "0.5.0 · 01/12/2026\n\n**Cầu thang viết lại** với bảng 3 tab:\n- Hình & bậc: nhận các mặt bậc đã chia (thẳng, chữ L, chữ U, có chiếu nghỉ), 1 mặt dải cung (tự chia bậc cong) hoặc 1 mặt chữ nhật (tự chia bậc). Tổng cao, đảo chiều, số bậc; hiện N, h, b, 2h+b.\n- Kết cấu & ốp: BTCT liền khối đáy dốc / bậc xây đặc / bậc rời; ốp gỗ, đá; ốp cổ bậc; mũi bậc; LED mũi bậc.\n- Lan can & dầm: tay vịn 5 biên dạng, 4 vật liệu, LED dưới tay vịn; lan can kính hoặc song từng bên; dầm biên che hông / lộ hông / làm lan can / tự nhập.\n- Xem trước khung xanh: click mặt bằng để đổi, Shift+click thêm mặt bậc, double-click lấy cả mặt bằng. Chọn cầu thang đã tạo, bấm lại nút để sửa.\n\n**Mái ngói:** bỏ phần tạo mái. Chọn mặt nào thì lợp ngói lên mặt đó, kể cả mặt phẳng ngang.\n\n0.4.1 · 01/12/2026\n\nMái ngói: ngói phủ kín mặt mái. Viên chạm mép được cắt theo biên (trước đây chỉ đặt viên nguyên nên hở mép). Thêm ngói bò cho mặt đơn: ngói bò nóc ở đỉnh mái 1 dốc, ngói bò rìa ở 2 cạnh dốc tự do và đầu hồi. Có tuỳ chọn bật/tắt riêng.\n\n0.4.0 · 01/12/2026\n\nThêm nút **Dọn rác toàn file** (icon tờ file + chổi) ngay cạnh nút Dọn nét. Nút \"Quét sạch model\" cũ ở nhóm sau được bỏ để khỏi trùng."
+      "notes": "0.5.1 · 01/12/2026\n\nMái ngói: sửa lỗi không hiện ngói bò nóc và ngói bò rìa. Phần vẽ viên ngói bò viết lại bằng cộng toạ độ trực tiếp, thay cho Point3d#offset với độ dài âm. Thêm nắp 2 đầu viên. Bảng báo số dải ngói bò đã dựng, và báo nếu có dải không dựng được.\n\n0.5.0 · 01/12/2026\n\n**Cầu thang viết lại** với bảng 3 tab:\n- Hình & bậc: nhận các mặt bậc đã chia (thẳng, chữ L, chữ U, có chiếu nghỉ), 1 mặt dải cung (tự chia bậc cong) hoặc 1 mặt chữ nhật (tự chia bậc). Tổng cao, đảo chiều, số bậc; hiện N, h, b, 2h+b.\n- Kết cấu & ốp: BTCT liền khối đáy dốc / bậc xây đặc / bậc rời; ốp gỗ, đá; ốp cổ bậc; mũi bậc; LED mũi bậc.\n- Lan can & dầm: tay vịn 5 biên dạng, 4 vật liệu, LED dưới tay vịn; lan can kính hoặc song từng bên; dầm biên che hông / lộ hông / làm lan can / tự nhập.\n- Xem trước khung xanh: click mặt bằng để đổi, Shift+click thêm mặt bậc, double-click lấy cả mặt bằng. Chọn cầu thang đã tạo, bấm lại nút để sửa.\n\n**Mái ngói:** bỏ phần tạo mái. Chọn mặt nào thì lợp ngói lên mặt đó, kể cả mặt phẳng ngang.\n\n0.4.1 · 01/12/2026\n\nMái ngói: ngói phủ kín mặt mái. Viên chạm mép được cắt theo biên (trước đây chỉ đặt viên nguyên nên hở mép). Thêm ngói bò cho mặt đơn: ngói bò nóc ở đỉnh mái 1 dốc, ngói bò rìa ở 2 cạnh dốc tự do và đầu hồi. Có tuỳ chọn bật/tắt riêng."
     },
     {
       "slug": "hsnt2d",
