@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-01 09:36",
+  "updated": "2026-12-01 10:10",
   "notice": null,
   "plugins": [
     {
@@ -81,6 +81,27 @@
       "sha256": "954e524ca545bba3fae1b8309b276777ae646931b2b1ce8414ac8ac7eed85065",
       "size": 1544526,
       "date": "26/11/2026"
+    },
+    {
+      "slug": "a8_window",
+      "name": "A8 Cửa nhôm kính",
+      "product": "window",
+      "paid": true,
+      "trial": true,
+      "key_hint": "A8CK-…",
+      "extension_name": "A8 Cua nhom kinh",
+      "loader_file": "a8_window.rb",
+      "folder": "a8_window",
+      "description": "Chọn mặt ô cửa (chữ nhật, vòm, tròn, đa giác) → tự chia cánh, fix / mở quay / hất / lật-quay / lùa / gập, hệ Xingfa, Việt Pháp, PMA, nan và hoa kính. Sửa lại được.",
+      "min_sketchup": 2021,
+      "icon": "icons/a8_window.png",
+      "restart": true,
+      "version": "1.0.0",
+      "download": "packages/A8_Cua_Nhom_Kinh_1.0.0.rbz",
+      "sha256": "45cb9098872815c6611c03523b34b8a622524d77b0ce3c5dfcf376c17c4e5bf6",
+      "size": 53103,
+      "date": "01/12/2026",
+      "notes": "1.0.0 · 01/12/2026\n\nBản đầu tiên. Chọn mặt ô cửa (chữ nhật, vòm, tròn, đa giác) → bảng có hình mặt đứng 2D, tự chia cánh theo bề rộng. Bấm từng ô chọn Fix / Mở quay / Mở hất / Lật-quay / Lùa / Gập trượt, bản lề hoặc hướng trượt. Ô fix trên / dưới bật tắt được, nhập chiều cao, liền một tấm hoặc chia theo cánh. Hệ Xingfa 55 / 93, Việt Pháp 4400 / 2600, PMA (kích thước sửa được), 5 màu nhôm, 4 loại kính. Nan dọc, nan ngang, ô vuông, ô trám, hoa quạt cho vòm tân cổ điển. Tay nắm mặc định (component thay được). Tag riêng cho khung, cánh, kính, nan, tay nắm, ký hiệu mở (nét đứt). Chọn cửa đã dựng bấm lại nút để sửa và dựng lại tại chỗ."
     }
   ]
 }
