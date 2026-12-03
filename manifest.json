@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-01 17:24",
+  "updated": "2026-12-03 11:18",
   "notice": null,
   "plugins": [
     {
@@ -56,11 +56,11 @@
       "min_sketchup": 2022,
       "icon": "icons/hsnt2d.png",
       "restart": true,
-      "version": "4.10.2",
-      "download": "packages/ARCH_HIEU_HSNT_2D_4.10.2.rbz",
-      "sha256": "d3066f35344725fbfb2f2bcc01e42698edb2f27c70343fb30d6efdee3af782db",
-      "size": 6396654,
-      "date": "26/11/2026"
+      "version": "4.11.0",
+      "download": "packages/ARCH_HIEU_HSNT_2D_4.11.0.rbz",
+      "sha256": "d5a2406b3d38f48f33530732c999b8e355c78a58523942895461376a50241625",
+      "size": 6405979,
+      "date": "03/12/2026"
     },
     {
       "slug": "hieu_arch6",
