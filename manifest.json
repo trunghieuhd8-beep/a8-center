@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-04 12:17",
+  "updated": "2026-12-04 14:42",
   "notice": null,
   "plugins": [
     {
@@ -96,12 +96,12 @@
       "min_sketchup": 2021,
       "icon": "icons/a8_window.png",
       "restart": true,
-      "version": "1.0.5",
-      "download": "packages/A8_Cua_Nhom_Kinh_1.0.5.rbz",
-      "sha256": "b843355fd70cb6b9db6d373bc200f80f792679dabdeacdb0ca67526913530bd8",
-      "size": 70380,
+      "version": "1.0.6",
+      "download": "packages/A8_Cua_Nhom_Kinh_1.0.6.rbz",
+      "sha256": "17aba94a47e716299c05b14633b3da740653b6b801b17f41668d54df9fefca97",
+      "size": 73260,
       "date": "04/12/2026",
-      "notes": "1.0.5 · 04/12/2026\n\nGiao diện được mã hoá cùng plugin. Kiểm bản quyền cả khi dựng cửa.\n\n1.0.4 · 01/12/2026\n\n- Sửa: Loại cửa \"Mở quay 2 cánh\" mà nhập Số cánh 2 thì thành 2 ô × 2 cánh (4 cánh). Giờ Số cánh là số cánh thật: tự gộp từng cặp thành 1 ô 2 cánh không đố giữa; số lẻ thì cánh cuối là mở quay đơn.\n- Bảng báo \"tắt hẳn và mở lại SketchUp\" khi plugin vừa cập nhật mà SketchUp vẫn chạy code cũ (trước đây nhãn ô hiện \"undefined\" và dựng sai).\n\n1.0.3 · 01/12/2026\n\n- Gộp / tách ô tuỳ ý bằng nút tròn trên từng đường đố, ở cả hàng chính, fix trên và fix dưới. Ví dụ 4 cánh mà fix trên chia 2 ô lệch nhau.\n- Loại mới **Mở quay 2 cánh (vào nhau)**: 2 cánh trong 1 ô, không có đố giữa, mỗi cánh một bản lề. Gộp 2 ô mở quay trái + phải thì tự chuyển sang loại này. Mẫu \"2 cánh mở quay\" và cửa mới 2 cánh mặc định dùng loại này.\n- Sửa gập trượt: khi mở, thân các cánh đâm vào nhau. Bản lề giữa 2 cánh giờ đổi mặt xen kẽ (mặt trước / mặt sau) theo góc gập, các cánh chỉ chạm nhau ở bản lề."
+      "notes": "1.0.6 · 04/12/2026\n\n- Chọn Loại cửa là đổi ngay (trước phải bấm thêm Chia đều / Tự chia).\n- Cửa mở quay nhiều cánh mặc định đi từng cặp, không có đố giữa 2 cánh. Cần từng cánh có đố thì chọn \"Mở quay từng cánh\".\n- Hình xem trước không còn vẽ đố giữa các cánh lùa và gập trượt.\n- Làm nhiều cửa liên tiếp: để bảng mở, chọn mặt khác rồi bấm Áp dụng; chọn cửa đã dựng thì sửa cửa đó.\n- Sửa Tách ô làm một cánh thành fix.\n\n1.0.5 · 04/12/2026\n\nGiao diện được mã hoá cùng plugin. Kiểm bản quyền cả khi dựng cửa.\n\n1.0.4 · 01/12/2026\n\n- Sửa: Loại cửa \"Mở quay 2 cánh\" mà nhập Số cánh 2 thì thành 2 ô × 2 cánh (4 cánh). Giờ Số cánh là số cánh thật: tự gộp từng cặp thành 1 ô 2 cánh không đố giữa; số lẻ thì cánh cuối là mở quay đơn.\n- Bảng báo \"tắt hẳn và mở lại SketchUp\" khi plugin vừa cập nhật mà SketchUp vẫn chạy code cũ (trước đây nhãn ô hiện \"undefined\" và dựng sai)."
     }
   ]
 }
