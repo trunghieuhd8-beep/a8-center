@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-04 14:42",
+  "updated": "2026-12-04 15:22",
   "notice": null,
   "plugins": [
     {
@@ -96,12 +96,12 @@
       "min_sketchup": 2021,
       "icon": "icons/a8_window.png",
       "restart": true,
-      "version": "1.0.6",
-      "download": "packages/A8_Cua_Nhom_Kinh_1.0.6.rbz",
-      "sha256": "17aba94a47e716299c05b14633b3da740653b6b801b17f41668d54df9fefca97",
-      "size": 73260,
+      "version": "1.1.0",
+      "download": "packages/A8_Cua_Nhom_Kinh_1.1.0.rbz",
+      "sha256": "3d1d0a7be37352385d7ceaad70ec0212d859aac664741bb797e00158dfc89510",
+      "size": 82395,
       "date": "04/12/2026",
-      "notes": "1.0.6 · 04/12/2026\n\n- Chọn Loại cửa là đổi ngay (trước phải bấm thêm Chia đều / Tự chia).\n- Cửa mở quay nhiều cánh mặc định đi từng cặp, không có đố giữa 2 cánh. Cần từng cánh có đố thì chọn \"Mở quay từng cánh\".\n- Hình xem trước không còn vẽ đố giữa các cánh lùa và gập trượt.\n- Làm nhiều cửa liên tiếp: để bảng mở, chọn mặt khác rồi bấm Áp dụng; chọn cửa đã dựng thì sửa cửa đó.\n- Sửa Tách ô làm một cánh thành fix.\n\n1.0.5 · 04/12/2026\n\nGiao diện được mã hoá cùng plugin. Kiểm bản quyền cả khi dựng cửa.\n\n1.0.4 · 01/12/2026\n\n- Sửa: Loại cửa \"Mở quay 2 cánh\" mà nhập Số cánh 2 thì thành 2 ô × 2 cánh (4 cánh). Giờ Số cánh là số cánh thật: tự gộp từng cặp thành 1 ô 2 cánh không đố giữa; số lẻ thì cánh cuối là mở quay đơn.\n- Bảng báo \"tắt hẳn và mở lại SketchUp\" khi plugin vừa cập nhật mà SketchUp vẫn chạy code cũ (trước đây nhãn ô hiện \"undefined\" và dựng sai)."
+      "notes": "1.1.0 · 04/12/2026\n\n**Cửa nội thất, 4 hệ mới:**\n- Slim: khung cánh 20 mm, không ngưỡng dưới.\n- Slim tràn viền: kính phủ kín mặt cánh, dùng cho cánh tủ và cửa phòng.\n- Kính cường lực không khung: kẹp kính góc, tay nắm ống 2 mặt.\n- Cửa sắt kính: nan chia ô.\n- Kèm 4 mẫu nhanh, tay kéo dài, kính xám khói và kính đen.\n\n**Khác:**\n- Không vẽ ký hiệu mở cánh trên model nữa (bật lại được). File cũ: ký hiệu tự ẩn khi mở plugin.\n- Tuỳ chọn có / không khung dưới.\n- Cửa lùa 4 cánh: 2 cánh giữa chạy, 2 cánh ngoài đứng yên.\n\n1.0.6 · 04/12/2026\n\n- Chọn Loại cửa là đổi ngay (trước phải bấm thêm Chia đều / Tự chia).\n- Cửa mở quay nhiều cánh mặc định đi từng cặp, không có đố giữa 2 cánh. Cần từng cánh có đố thì chọn \"Mở quay từng cánh\".\n- Hình xem trước không còn vẽ đố giữa các cánh lùa và gập trượt.\n- Làm nhiều cửa liên tiếp: để bảng mở, chọn mặt khác rồi bấm Áp dụng; chọn cửa đã dựng thì sửa cửa đó.\n- Sửa Tách ô làm một cánh thành fix.\n\n1.0.5 · 04/12/2026\n\nGiao diện được mã hoá cùng plugin. Kiểm bản quyền cả khi dựng cửa."
     }
   ]
 }
