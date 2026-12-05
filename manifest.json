@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-04 15:22",
+  "updated": "2026-12-05 10:23",
   "notice": null,
   "plugins": [
     {
@@ -35,12 +35,12 @@
       "paid": true,
       "trial": true,
       "key_hint": "A8MT-…",
-      "version": "0.6.1",
-      "download": "packages/A8_Model_Tools_0.6.1.rbz",
-      "sha256": "5e9c100d566e24975f429127689cbbed2a3444db3ac0f24402ee2d458d4b2bff",
-      "size": 611211,
-      "date": "04/12/2026",
-      "notes": "0.6.1 · Lan can theo mẫu của bạn\n\n**Lan can:**\n- Chọn bất kỳ file SKP nào trong thư mục mẫu, plugin tự co vừa chiều cao và lặp theo tuyến: đoạn thẳng, góc, cung tròn.\n- Lấy mẫu từ lựa chọn: chọn một tấm lan can trong bản vẽ, lưu thành mẫu dùng lại.\n- Tuỳ chọn thêm tay vịn, thanh đáy và trụ A8 quanh mẫu. Ảnh mẫu tự lấy từ file SKP.\n- Gói cài không kèm mẫu tải từ 3D Warehouse. Đặt file SKP vào Documents/A8 Lan can hoặc bấm Chọn thư mục.\n\n**Bảo vệ:** giao diện các bảng được mã hoá cùng plugin.\n\nKhởi động lại SketchUp sau khi cập nhật để hiện nút Lan can.\n\n0.6.0 · Lan can theo đường dẫn\n\nThêm nút Lan can ở cuối thanh A8. Chọn một cung hoặc chuỗi cạnh ngang để dựng song thẳng, ô chữ nhật, bụng bầu, kính có trụ hoặc kính chân đế. Chỉnh chiều cao, bước trụ, khe song, độ lùi và hướng. Chọn nhóm đã tạo để đổi mẫu hoặc thông số. Khi cập nhật, công cụ dựng lại phần bên trong nhóm.\n\nKiểu thứ sáu (hoa cuộn) cần tệp ornament.skp trong thư viện riêng. Chọn thư mục để dùng các mẫu 3D Warehouse đã có trên máy. Gói cài không kèm thư viện này.\n\nKhởi động lại SketchUp sau khi cập nhật để hiện nút mới.\n\n0.5.1 · 01/12/2026\n\nMái ngói: sửa lỗi không hiện ngói bò nóc và ngói bò rìa. Phần vẽ viên ngói bò viết lại bằng cộng toạ độ trực tiếp, thay cho Point3d#offset với độ dài âm. Thêm nắp 2 đầu viên. Bảng báo số dải ngói bò đã dựng, và báo nếu có dải không dựng được."
+      "version": "0.6.2",
+      "download": "packages/A8_Model_Tools_0.6.2.rbz",
+      "sha256": "da4ba138bc59dd5176930242c85d66081f820c2e96eff4e900ad830fd909df9b",
+      "size": 614433,
+      "date": "05/12/2026",
+      "notes": "0.6.2 · Ngói bò từng viên\n\n**Mái ngói:**\n- Ngói bò lợp từng viên khoảng 300 mm, có gờ nối giữa các viên, thay cho ống tròn liền.\n- Chân viên ôm sát mặt ngói hai bên, không còn hở hay lơ lửng. Bò rìa hạ chân ôm mép đầu hồi.\n- Thêm kiểu bò góc 382 (Đông Anh) bên cạnh bò tròn. Chỉnh bề rộng viên trong bảng.\n- Mái 4 mái có thêm ngói bò trên 4 sống mái. Bản cũ chỉ đặt trên sống nóc.\n\nChọn mái đã tạo, bấm Dựng lại để đổi sang ngói bò mới.\n\n0.6.1 · Lan can theo mẫu của bạn\n\n**Lan can:**\n- Chọn bất kỳ file SKP nào trong thư mục mẫu, plugin tự co vừa chiều cao và lặp theo tuyến: đoạn thẳng, góc, cung tròn.\n- Lấy mẫu từ lựa chọn: chọn một tấm lan can trong bản vẽ, lưu thành mẫu dùng lại.\n- Tuỳ chọn thêm tay vịn, thanh đáy và trụ A8 quanh mẫu. Ảnh mẫu tự lấy từ file SKP.\n- Gói cài không kèm mẫu tải từ 3D Warehouse. Đặt file SKP vào Documents/A8 Lan can hoặc bấm Chọn thư mục.\n\n**Bảo vệ:** giao diện các bảng được mã hoá cùng plugin.\n\nKhởi động lại SketchUp sau khi cập nhật để hiện nút Lan can.\n\n0.6.0 · Lan can theo đường dẫn\n\nThêm nút Lan can ở cuối thanh A8. Chọn một cung hoặc chuỗi cạnh ngang để dựng song thẳng, ô chữ nhật, bụng bầu, kính có trụ hoặc kính chân đế. Chỉnh chiều cao, bước trụ, khe song, độ lùi và hướng. Chọn nhóm đã tạo để đổi mẫu hoặc thông số. Khi cập nhật, công cụ dựng lại phần bên trong nhóm.\n\nKiểu thứ sáu (hoa cuộn) cần tệp ornament.skp trong thư viện riêng. Chọn thư mục để dùng các mẫu 3D Warehouse đã có trên máy. Gói cài không kèm thư viện này.\n\nKhởi động lại SketchUp sau khi cập nhật để hiện nút mới."
     },
     {
       "slug": "hsnt2d",
