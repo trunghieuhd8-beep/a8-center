@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-08 08:56",
+  "updated": "2026-12-15 11:36",
   "notice": null,
   "plugins": [
     {
@@ -102,6 +102,24 @@
       "size": 82395,
       "date": "04/12/2026",
       "notes": "1.1.0 · 04/12/2026\n\n**Cửa nội thất, 4 hệ mới:**\n- Slim: khung cánh 20 mm, không ngưỡng dưới.\n- Slim tràn viền: kính phủ kín mặt cánh, dùng cho cánh tủ và cửa phòng.\n- Kính cường lực không khung: kẹp kính góc, tay nắm ống 2 mặt.\n- Cửa sắt kính: nan chia ô.\n- Kèm 4 mẫu nhanh, tay kéo dài, kính xám khói và kính đen.\n\n**Khác:**\n- Không vẽ ký hiệu mở cánh trên model nữa (bật lại được). File cũ: ký hiệu tự ẩn khi mở plugin.\n- Tuỳ chọn có / không khung dưới.\n- Cửa lùa 4 cánh: 2 cánh giữa chạy, 2 cánh ngoài đứng yên.\n\n1.0.6 · 04/12/2026\n\n- Chọn Loại cửa là đổi ngay (trước phải bấm thêm Chia đều / Tự chia).\n- Cửa mở quay nhiều cánh mặc định đi từng cặp, không có đố giữa 2 cánh. Cần từng cánh có đố thì chọn \"Mở quay từng cánh\".\n- Hình xem trước không còn vẽ đố giữa các cánh lùa và gập trượt.\n- Làm nhiều cửa liên tiếp: để bảng mở, chọn mặt khác rồi bấm Áp dụng; chọn cửa đã dựng thì sửa cửa đó.\n- Sửa Tách ô làm một cánh thành fix.\n\n1.0.5 · 04/12/2026\n\nGiao diện được mã hoá cùng plugin. Kiểm bản quyền cả khi dựng cửa."
+    },
+    {
+      "slug": "ho_so_chua_chot",
+      "name": "Hồ Sơ Chưa Chốt",
+      "extension_name": "Hồ Sơ Chưa Chốt",
+      "loader_file": "ho_so_chua_chot.rb",
+      "folder": "ho_so_chua_chot",
+      "description": "Game bắn súng góc nhìn thứ nhất chơi ngay trên model SketchUp của bạn: phe Chủ nhà đấu phe Thiết kế, chơi với bot hoặc rủ bạn bè vào phòng. Miễn phí. Cần Windows.",
+      "min_sketchup": 2021,
+      "notes": "0.7.1: Vào game là Tạo phòng, chọn phe rồi chọn 1 trong 4 nhân vật của phe, chờ bạn bè vào rồi Enter để bắt đầu. Giọng thoại thật cho 8 nhân vật. Hồi sinh chỉ cầm đồ nhân vật, súng phải nhặt, chết rơi hết đồ. Map lưu theo tên file vẽ, lần sau mở ngay.",
+      "icon": "icons/ho_so_chua_chot.png",
+      "restart": true,
+      "paid": false,
+      "version": "0.7.1",
+      "download": "packages/Ho_So_Chua_Chot_0.7.1.rbz",
+      "sha256": "391cb870257bf64bf6008106ce4eedffc28b363f018b12b00f7b984d5d7e61f9",
+      "size": 45139647,
+      "date": "15/12/2026"
     }
   ]
 }
