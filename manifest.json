@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-15 21:05",
+  "updated": "2026-12-15 21:09",
   "notice": null,
   "plugins": [
     {
@@ -35,12 +35,12 @@
       "paid": true,
       "trial": true,
       "key_hint": "A8MT-…",
-      "version": "0.6.3",
-      "download": "packages/A8_Model_Tools_0.6.3.rbz",
-      "sha256": "601402c7ef21655c0a9c1f10f6508ba02e773d0944d82dfa1a03786c9f8ab1b7",
-      "size": 631269,
-      "date": "08/12/2026",
-      "notes": "Bản 0.6.3"
+      "version": "0.7.0",
+      "download": "packages/A8_Model_Tools_0.7.0.rbz",
+      "sha256": "37249b5f081477b07f56b7dcfadc1889059724e1529e404ebd0e022a7d5035b7",
+      "size": 514558,
+      "date": "15/12/2026",
+      "notes": "Bản 0.7.0"
     },
     {
       "slug": "hsnt2d",
@@ -73,16 +73,16 @@
       "extension_name": "A8 Cua nhom kinh",
       "loader_file": "a8_window.rb",
       "folder": "a8_window",
-      "description": "Cửa nhôm kính.",
+      "description": "Cửa nhôm kính, mái ngói, lan can.",
       "min_sketchup": 2021,
       "icon": "icons/a8_window.png",
       "restart": true,
-      "version": "1.1.0",
-      "download": "packages/A8_Cua_Nhom_Kinh_1.1.0.rbz",
-      "sha256": "3d1d0a7be37352385d7ceaad70ec0212d859aac664741bb797e00158dfc89510",
-      "size": 82395,
-      "date": "04/12/2026",
-      "notes": "Bản 1.1.0"
+      "version": "1.2.0",
+      "download": "packages/A8_Cua_Nhom_Kinh_1.2.0.rbz",
+      "sha256": "cbe641bb4916399a323836c1488e14de1f7786cc699724d0d9d76fc29730430a",
+      "size": 33759712,
+      "date": "15/12/2026",
+      "notes": "Bản 1.2.0 · Mới: Mái ngói, Lan can"
     },
     {
       "slug": "ho_so_chua_chot",
