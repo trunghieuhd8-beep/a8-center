@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-15 11:36",
+  "updated": "2026-12-15 14:12",
   "notice": null,
   "plugins": [
     {
@@ -105,20 +105,20 @@
     },
     {
       "slug": "ho_so_chua_chot",
-      "name": "Hồ Sơ Chưa Chốt",
-      "extension_name": "Hồ Sơ Chưa Chốt",
+      "name": "Thiết Kế Chốt - Final 19",
+      "extension_name": "Thiết Kế Chốt - Final 19",
       "loader_file": "ho_so_chua_chot.rb",
       "folder": "ho_so_chua_chot",
-      "description": "Game bắn súng góc nhìn thứ nhất chơi ngay trên model SketchUp của bạn: phe Chủ nhà đấu phe Thiết kế, chơi với bot hoặc rủ bạn bè vào phòng. Miễn phí. Cần Windows.",
+      "description": "Game bắn súng góc nhìn thứ nhất chơi ngay trên model SketchUp của bạn: phe Chủ nhà đấu phe Thiết kế, chơi với máy hoặc rủ bạn bè vào phòng. Miễn phí. Cần Windows.",
       "min_sketchup": 2021,
-      "notes": "0.7.1: Vào game là Tạo phòng, chọn phe rồi chọn 1 trong 4 nhân vật của phe, chờ bạn bè vào rồi Enter để bắt đầu. Giọng thoại thật cho 8 nhân vật. Hồi sinh chỉ cầm đồ nhân vật, súng phải nhặt, chết rơi hết đồ. Map lưu theo tên file vẽ, lần sau mở ngay.",
-      "icon": "icons/ho_so_chua_chot.png",
+      "notes": "0.8.0: Đổi tên game thành Thiết Kế Chốt - Final 19, logo mới. Sinh viên kiến trúc áo đỏ số 7, cầm đèn ông sao, đi dép tổ ong. Phe Chủ nhà màu xanh, phe Thiết kế màu đỏ. Ném đồ nhân vật xong còn tay không để đấm. Cài đặt chỉ hiện 4 nhân vật của phe đã chọn.\n0.7.1: Vào game là Tạo phòng, chọn phe rồi chọn nhân vật, phòng chờ. Giọng thoại thật cho 8 nhân vật. Hồi sinh chỉ cầm đồ nhân vật, súng phải nhặt, chết rơi hết đồ. Map lưu theo tên file vẽ.",
+      "icon": "icons/thiet_ke_chot.png",
       "restart": true,
       "paid": false,
-      "version": "0.7.1",
-      "download": "packages/Ho_So_Chua_Chot_0.7.1.rbz",
-      "sha256": "391cb870257bf64bf6008106ce4eedffc28b363f018b12b00f7b984d5d7e61f9",
-      "size": 45139647,
+      "version": "0.8.0",
+      "download": "packages/Ho_So_Chua_Chot_0.8.0.rbz",
+      "sha256": "11f0a9097f480eae220e5f0e8c186771d94d26faa8afa3006522f80c95ea82ab",
+      "size": 45393180,
       "date": "15/12/2026"
     }
   ]
