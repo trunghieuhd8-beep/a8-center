@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-15 14:12",
+  "updated": "2026-12-15 15:59",
   "notice": null,
   "plugins": [
     {
@@ -14,12 +14,12 @@
       "min_sketchup": 2021,
       "icon": "icons/a8_center.png",
       "restart": true,
-      "notes": "1.1.3: Mã hoá A8 Center; khi cập nhật plugin thì dọn file của bản cũ.\n1.1.2: Sửa màn đăng nhập không tự ẩn sau khi đăng nhập xong.\n1.1.1: Hiện thẻ các plugin bán sắp phát hành để đăng ký dùng thử / kích hoạt key trước.\n1.1.0: Đăng nhập bằng tên + số điện thoại, xem bản quyền từng plugin, dùng thử 1 ngày, nhập key (key riêng hoặc Combo A8). Icon mới đồng bộ.\n1.0.1: Đọc phiên bản đã cài từ file trên đĩa.\n1.0.0: Bản đầu tiên.",
       "version": "1.1.3",
       "download": "packages/A8_Center_1.1.3.rbz",
       "sha256": "70a64a772dcdbb73b249bdf9803a744fda878a67ecd1dbdb11186feba4bcddd4",
       "size": 35430,
-      "date": "04/12/2026"
+      "date": "04/12/2026",
+      "notes": "Bản 1.1.3"
     },
     {
       "slug": "a8_model_tools",
@@ -40,7 +40,7 @@
       "sha256": "601402c7ef21655c0a9c1f10f6508ba02e773d0944d82dfa1a03786c9f8ab1b7",
       "size": 631269,
       "date": "08/12/2026",
-      "notes": "0.6.3 · Lan can và đẩy mặt cong · 07/12/2026\n\n- Lan can có hình xem trước màu xanh. Bấm cạnh hoặc cung khác để đổi tuyến ngay khi bảng đang mở. Giữ Shift để nối các cạnh chung đầu mút. Chọn nhóm lan can để sửa.\n- Đưa hai trụ biên vào trong chiều dài tuyến, chia lại song và kính. Sửa cách lặp khoang hoa sắt mạ vàng và WKS. Với file có nhiều ban công, dùng một khoang riêng. Các mẫu SKP cá nhân nằm ngoài gói.\n- Đẩy mặt cong hiện mặt mờ và mũi tên. Bấm Tab hoặc chuột phải để đảo hướng. Nhập độ dài theo hướng đang xem, có thể ghi dấu + hoặc - để chỉ định hướng. Esc hủy.\n- Khởi động lại SketchUp để nạp thay đổi.\n\n0.6.2 · Ngói bò từng viên\n\n**Mái ngói:**\n- Ngói bò lợp từng viên khoảng 300 mm, có gờ nối giữa các viên, thay cho ống tròn liền.\n- Chân viên ôm sát mặt ngói hai bên, không còn hở hay lơ lửng. Bò rìa hạ chân ôm mép đầu hồi.\n- Thêm kiểu bò góc 382 (Đông Anh) bên cạnh bò tròn. Chỉnh bề rộng viên trong bảng.\n- Mái 4 mái có thêm ngói bò trên 4 sống mái. Bản cũ chỉ đặt trên sống nóc.\n\nChọn mái đã tạo, bấm Dựng lại để đổi sang ngói bò mới.\n\n0.6.1 · Lan can theo mẫu của bạn\n\n**Lan can:**\n- Chọn bất kỳ file SKP nào trong thư mục mẫu, plugin tự co vừa chiều cao và lặp theo tuyến: đoạn thẳng, góc, cung tròn.\n- Lấy mẫu từ lựa chọn: chọn một tấm lan can trong bản vẽ, lưu thành mẫu dùng lại.\n- Tuỳ chọn thêm tay vịn, thanh đáy và trụ A8 quanh mẫu. Ảnh mẫu tự lấy từ file SKP.\n- Gói cài không kèm mẫu tải từ 3D Warehouse. Đặt file SKP vào Documents/A8 Lan can hoặc bấm Chọn thư mục.\n\n**Bảo vệ:** giao diện các bảng được mã hoá cùng plugin.\n\nKhởi động lại SketchUp sau khi cập nhật để hiện nút Lan can."
+      "notes": "Bản 0.6.3"
     },
     {
       "slug": "hsnt2d",
@@ -60,7 +60,8 @@
       "download": "packages/ARCH_HIEU_HSNT_2D_4.11.1.rbz",
       "sha256": "1a7c5ed8b3853a34b843cb9e41bb0c5362bacf2d80a7bf35ba6ab9628c390a02",
       "size": 6262399,
-      "date": "04/12/2026"
+      "date": "04/12/2026",
+      "notes": "Bản 4.11.1"
     },
     {
       "slug": "hieu_arch6",
@@ -80,7 +81,8 @@
       "download": "packages/HIEU_ARCH_6.0.1.rbz",
       "sha256": "954e524ca545bba3fae1b8309b276777ae646931b2b1ce8414ac8ac7eed85065",
       "size": 1544526,
-      "date": "26/11/2026"
+      "date": "26/11/2026",
+      "notes": "Bản 6.0.1"
     },
     {
       "slug": "a8_window",
@@ -101,7 +103,7 @@
       "sha256": "3d1d0a7be37352385d7ceaad70ec0212d859aac664741bb797e00158dfc89510",
       "size": 82395,
       "date": "04/12/2026",
-      "notes": "1.1.0 · 04/12/2026\n\n**Cửa nội thất, 4 hệ mới:**\n- Slim: khung cánh 20 mm, không ngưỡng dưới.\n- Slim tràn viền: kính phủ kín mặt cánh, dùng cho cánh tủ và cửa phòng.\n- Kính cường lực không khung: kẹp kính góc, tay nắm ống 2 mặt.\n- Cửa sắt kính: nan chia ô.\n- Kèm 4 mẫu nhanh, tay kéo dài, kính xám khói và kính đen.\n\n**Khác:**\n- Không vẽ ký hiệu mở cánh trên model nữa (bật lại được). File cũ: ký hiệu tự ẩn khi mở plugin.\n- Tuỳ chọn có / không khung dưới.\n- Cửa lùa 4 cánh: 2 cánh giữa chạy, 2 cánh ngoài đứng yên.\n\n1.0.6 · 04/12/2026\n\n- Chọn Loại cửa là đổi ngay (trước phải bấm thêm Chia đều / Tự chia).\n- Cửa mở quay nhiều cánh mặc định đi từng cặp, không có đố giữa 2 cánh. Cần từng cánh có đố thì chọn \"Mở quay từng cánh\".\n- Hình xem trước không còn vẽ đố giữa các cánh lùa và gập trượt.\n- Làm nhiều cửa liên tiếp: để bảng mở, chọn mặt khác rồi bấm Áp dụng; chọn cửa đã dựng thì sửa cửa đó.\n- Sửa Tách ô làm một cánh thành fix.\n\n1.0.5 · 04/12/2026\n\nGiao diện được mã hoá cùng plugin. Kiểm bản quyền cả khi dựng cửa."
+      "notes": "Bản 1.1.0"
     },
     {
       "slug": "ho_so_chua_chot",
@@ -109,17 +111,17 @@
       "extension_name": "Thiết Kế Chốt - Final 19",
       "loader_file": "ho_so_chua_chot.rb",
       "folder": "ho_so_chua_chot",
-      "description": "Game bắn súng góc nhìn thứ nhất chơi ngay trên model SketchUp của bạn: phe Chủ nhà đấu phe Thiết kế, chơi với máy hoặc rủ bạn bè vào phòng. Miễn phí. Cần Windows.",
+      "description": "Trân trọng kính mời 2 bên có mặt tại công trình lúc 8 giờ sáng để họp trao đổi phương án Final 19.",
       "min_sketchup": 2021,
-      "notes": "0.8.0: Đổi tên game thành Thiết Kế Chốt - Final 19, logo mới. Sinh viên kiến trúc áo đỏ số 7, cầm đèn ông sao, đi dép tổ ong. Phe Chủ nhà màu xanh, phe Thiết kế màu đỏ. Ném đồ nhân vật xong còn tay không để đấm. Cài đặt chỉ hiện 4 nhân vật của phe đã chọn.\n0.7.1: Vào game là Tạo phòng, chọn phe rồi chọn nhân vật, phòng chờ. Giọng thoại thật cho 8 nhân vật. Hồi sinh chỉ cầm đồ nhân vật, súng phải nhặt, chết rơi hết đồ. Map lưu theo tên file vẽ.",
       "icon": "icons/thiet_ke_chot.png",
       "restart": true,
       "paid": false,
-      "version": "0.8.0",
-      "download": "packages/Ho_So_Chua_Chot_0.8.0.rbz",
-      "sha256": "11f0a9097f480eae220e5f0e8c186771d94d26faa8afa3006522f80c95ea82ab",
-      "size": 45393180,
-      "date": "15/12/2026"
+      "version": "0.9.1",
+      "download": "packages/Ho_So_Chua_Chot_0.9.1.rbz",
+      "sha256": "e6e28d453acf87de5458460b17a41a6bb3891e1cf2548a4f029246053ac15c3a",
+      "size": 48897055,
+      "date": "15/12/2026",
+      "notes": "Bản 0.9.1"
     }
   ]
 }
