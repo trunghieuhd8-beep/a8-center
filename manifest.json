@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-15 21:09",
+  "updated": "2026-12-16 09:43",
   "notice": null,
   "plugins": [
     {
@@ -95,12 +95,12 @@
       "icon": "icons/thiet_ke_chot.png",
       "restart": true,
       "paid": false,
-      "version": "0.9.3",
-      "download": "packages/Ho_So_Chua_Chot_0.9.3.rbz",
-      "sha256": "d18bdd211239aa19e55872019c03678fcc7bf6985fce47cf8b159fffd8089d2b",
-      "size": 51334573,
-      "date": "15/12/2026",
-      "notes": "Bản 0.9.3"
+      "version": "0.9.4",
+      "download": "packages/Ho_So_Chua_Chot_0.9.4.rbz",
+      "sha256": "6302233b34c69dc86101ed698b92f42b50ea108ac3b4f06d82ee5df67eabd441",
+      "size": 51336560,
+      "date": "16/12/2026",
+      "notes": "Bản 0.9.4"
     }
   ]
 }
