@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "brand": "A8",
-  "updated": "2026-12-16 12:23",
+  "updated": "2026-12-29 16:45",
   "notice": null,
   "plugins": [
     {
@@ -41,6 +41,25 @@
       "size": 514558,
       "date": "15/12/2026",
       "notes": "Bản 0.7.0"
+    },
+    {
+      "slug": "a8_all_in_one",
+      "name": "A8 ALL IN ONE",
+      "paid": true,
+      "trial": false,
+      "extension_name": "A8 ALL IN ONE",
+      "loader_file": "a8_all_in_one.rb",
+      "folder": "a8_all_in_one",
+      "description": "HSNT, HSKC. Mỗi bộ môn một icon, một key.",
+      "min_sketchup": 2022,
+      "icon": "icons/a8_all_in_one.png",
+      "restart": true,
+      "version": "8.1.0",
+      "download": "packages/A8_ALL_IN_ONE_8.1.0.rbz",
+      "sha256": "e174986d7460b221ec52b00a259aa099a2547eb5a22b2bacb698cb0b84e1fe05",
+      "size": 8149375,
+      "date": "29/12/2026",
+      "notes": "Bản 8.1.0"
     },
     {
       "slug": "hsnt2d",
